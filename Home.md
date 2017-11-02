@@ -39,9 +39,19 @@
 	* records information about files produced by the scripts and
 	* provides documentation, version control and time & memory usage reports.
 
-## Author
+## Authors
 
-**Dr. Menachem Sklarz**, [Bioinformatics core facility](http://in.bgu.ac.il/en/bioinfo/Pages/default.aspx), National Institute of Biotechnology in the Negev, Ben Gurion University.
+### Main author: 
+
+**Dr. Menachem Sklarz** <sup>*</sup>.
+
+### Contributing authors:
+
+**Dr. Michal Gordon** <sup>*</sup>.
+
+**Dr. Liron Levin** <sup>*</sup>.
+
+<sup>*</sup> [Bioinformatics core facility](http://in.bgu.ac.il/en/bioinfo/Pages/default.aspx), National Institute of Biotechnology in the Negev, Ben Gurion University.
 
 [NeatSeq-Flow website](http://in.bgu.ac.il/en/bioinfo/Pages/software/neatseq-flow.aspx)
 
