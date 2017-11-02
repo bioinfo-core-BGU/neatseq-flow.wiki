@@ -11,8 +11,6 @@
 ## Documentation
 
 [ReadTheDocs](http://neatseq-flow.readthedocs.io/en/latest/)
-[Bioinfo core facility @ NIBN](http://in.bgu.ac.il/en/bioinfo/Pages/software/neatseq-flow.aspx)
-
 
 ## What is NeatSeq-Flow and why use it?
 
@@ -41,13 +39,12 @@
 	* records information about files produced by the scripts and
 	* provides documentation, version control and time & memory usage reports.
 
-
-
-**[See full documentation on RTD.](http://NeatSeq-Flow.readthedocs.io/en/latest/)**
-
 ## Author
 
-**Dr. Menachem Sklarz**, Bioinformatics core facility, National Institute of Biotechnology in the Negev, Ben Gurion University.
+**Dr. Menachem Sklarz**, [Bioinformatics core facility](http://in.bgu.ac.il/en/bioinfo/Pages/default.aspx), National Institute of Biotechnology in the Negev, Ben Gurion University.
+
+[NeatSeq-Flow website](http://in.bgu.ac.il/en/bioinfo/Pages/software/neatseq-flow.aspx)
+
 
 ## Contact
 
