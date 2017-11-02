@@ -4,6 +4,13 @@
 
 [![Documentation Status](https://readthedocs.org/projects/neatseq-flow/badge/?version=latest)](http://neatseq-flow.readthedocs.io/en/latest/?badge=latest)
 
+## Download
+
+[yoohoo](http://neatseq-flow.readthedocs.io/en/latest/?badge=latest)
+
+https://github.com/bioinfo-core-BGU/neatseq-flow/archive/master.zip
+
+## Documentation
 
 ## What is NeatSeq-Flow and why use it?
 
@@ -46,4 +53,4 @@ Please contact Menachem Sklarz at: [sklarz@bgu.ac.il](mailto:sklarz@bgu.ac.il)
 
 ## Citation
 
-Sklarz, Menachem, et al. (2017) **NeatSeq-Flow: A Lightweight Software for Efficient Execution of High Throughput Sequencing Workflows**. [bioRxiv doi: 10.1101/173005](http://www.biorxiv.org/content/early/2017/08/08/173005)
+Menachem Y. Sklarz, Michal Gordon, Vered Chalifa-Caspi (2017) **NeatSeq-Flow: A Lightweight Software for Efficient Execution of High Throughput Sequencing Workflows**. [bioRxiv doi: 10.1101/173005](http://www.biorxiv.org/content/early/2017/08/08/173005)
