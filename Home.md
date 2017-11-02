@@ -6,11 +6,13 @@
 
 ## Download
 
-[yoohoo](http://neatseq-flow.readthedocs.io/en/latest/?badge=latest)
-
-https://github.com/bioinfo-core-BGU/neatseq-flow/archive/master.zip
+[Download](https://github.com/bioinfo-core-BGU/neatseq-flow/archive/master.zip) and unzip.
 
 ## Documentation
+
+[ReadTheDocs](http://neatseq-flow.readthedocs.io/en/latest/)
+[Bioinfo core facility @ NIBN](http://in.bgu.ac.il/en/bioinfo/Pages/software/neatseq-flow.aspx)
+
 
 ## What is NeatSeq-Flow and why use it?
 
