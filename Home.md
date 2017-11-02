@@ -43,13 +43,13 @@
 
 ### Main author: 
 
-**Dr. Menachem Sklarz** <sup>*</sup>.
+**Dr. Menachem Sklarz** <sup>*</sup>
 
 ### Contributing authors:
 
-**Dr. Michal Gordon** <sup>*</sup>.
+**Dr. Michal Gordon** <sup>*</sup>
 
-**Dr. Liron Levin** <sup>*</sup>.
+**Dr. Liron Levin** <sup>*</sup>
 
 <sup>*</sup> [Bioinformatics core facility](http://in.bgu.ac.il/en/bioinfo/Pages/default.aspx), National Institute of Biotechnology in the Negev, Ben Gurion University.
 
