@@ -1,6 +1,6 @@
-# **NeatSeq-Flow**: A Lightweight Software for Efficient Execution of High Throughput Sequencing Workflows.
+<img src="https://github.com/bioinfo-core-BGU/neatseq-flow/blob/master/doc/source/figs/NeatSeq_Flow_logo.png" width="200">
 
-![NSF logo](https://github.com/bioinfo-core-BGU/neatseq-flow/blob/master/doc/source/figs/logo_Hor.png)
+# **NeatSeq-Flow**: A Lightweight Software for Efficient Execution of High Throughput Sequencing Workflows.
 
 [![Documentation Status](https://readthedocs.org/projects/neatseq-flow/badge/?version=latest)](http://neatseq-flow.readthedocs.io/en/latest/?badge=latest)
 
