@@ -10,7 +10,7 @@
 
 ## Get started
 
-Create a new directory anywhere, <code>cd</code> into it and execute the following command (make sure you supply the path to `neatseq_flow.py` and `YAML_pipelines`):
+Create a new directory anywhere, `cd` into it and execute the following command (make sure you supply the path to `neatseq_flow.py` and `YAML_pipelines`):
 
 
     python neatseq_flow.py                              \
