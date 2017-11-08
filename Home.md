@@ -7,8 +7,11 @@
 ## Download
 
 * Option 1. [Download](https://github.com/bioinfo-core-BGU/neatseq-flow/archive/master.zip) and unzip.
-
 * Option 2. `git clone https://github.com/bioinfo-core-BGU/neatseq-flow.git`
+
+You may have to install two `python` dependencies: `yaml` and `bunch`. This can be done with:
+
+`pip install yaml bunch`
 
 ## Get started
 
