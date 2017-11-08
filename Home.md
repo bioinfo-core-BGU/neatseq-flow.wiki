@@ -10,14 +10,13 @@
 
 ## Get started
 
-Create a new directory, <code>cd</code> into it and execute the following command (make sure you supply the path to neatseq_flow.py):
+Create a new directory anywhere, <code>cd</code> into it and execute the following command (make sure you supply the path to `neatseq_flow.py` and `YAML_pipelines`):
 
 
     python neatseq_flow.py                              \
         --sample_file YAML_pipelines/PE_tabular.nsfs    \
         --param_file  YAML_pipelines/mapping.yaml       \
-        --message     "an informative message"          \
-        --home_dir    /path/to/workflow/directory
+        --message     "an informative message"
 
 ## Documentation
 
