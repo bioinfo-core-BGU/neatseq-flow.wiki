@@ -6,7 +6,9 @@
 
 ## Download
 
-[Download](https://github.com/bioinfo-core-BGU/neatseq-flow/archive/master.zip) and unzip.
+* Option 1. [Download](https://github.com/bioinfo-core-BGU/neatseq-flow/archive/master.zip) and unzip.
+
+* Option 2. `git clone https://github.com/bioinfo-core-BGU/neatseq-flow.git`
 
 ## Get started
 
