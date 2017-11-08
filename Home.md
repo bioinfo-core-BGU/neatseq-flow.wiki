@@ -6,10 +6,11 @@
 
 ## Download
 
-* Option 1. [Download](https://github.com/bioinfo-core-BGU/neatseq-flow/archive/master.zip) and unzip.
-* Option 2. `git clone https://github.com/bioinfo-core-BGU/neatseq-flow.git`
+1. Clone the package from github:
 
-You may have to install two `python` dependencies: `yaml` and `bunch`. This can be done with:
+`git clone https://github.com/bioinfo-core-BGU/neatseq-flow.git`
+
+2. You may have to install two `python` dependencies: `yaml` and `bunch`. This can be done with:
 
 `pip install yaml bunch`
 
