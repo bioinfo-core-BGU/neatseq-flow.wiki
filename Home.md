@@ -16,12 +16,11 @@
 
 ## Get started
 
-Create a new directory anywhere, `cd` into it and execute the following commands:
+Create a new directory anywhere, `cd` into it and execute the following commands ($NSF_main is the directory where NeatSeq-Flow is installed):
 
-    git clone https://github.com/bioinfo-core-BGU/neatseq-flow.git
-    python neatseq-flow/neatseq_flow.py                              \
-        --sample_file neatseq-flow/YAML_pipelines/PE_tabular.nsfs    \
-        --param_file  neatseq-flow/YAML_pipelines/mapping.yaml       \
+    python $NSF_main/neatseq_flow.py                              \
+        --sample_file $NSF_main/YAML_pipelines/PE_tabular.nsfs    \
+        --param_file  $NSF_main/YAML_pipelines/mapping.yaml       \
         --message     "an informative message"
 
 ## Documentation
