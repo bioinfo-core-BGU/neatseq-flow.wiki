@@ -8,6 +8,17 @@
 
 [Download](https://github.com/bioinfo-core-BGU/neatseq-flow/archive/master.zip) and unzip.
 
+## Get started
+
+Create a new directory, <code>cd</code> into it and execute the following command (make sure you supply the path to neatseq_flow.py):
+
+
+    python neatseq_flow.py                              \
+        --sample_file YAML_pipelines/PE_tabular.nsfs    \
+        --param_file  YAML_pipelines/mapping.yaml       \
+        --message     "an informative message"          \
+        --home_dir    /path/to/workflow/directory
+
 ## Documentation
 
 [ReadTheDocs](http://neatseq-flow.readthedocs.io/en/latest/)
