@@ -14,6 +14,10 @@
 
 `pip install yaml bunch`
 
+3. Clone the package of modules from github:
+
+
+
 ## Get started
 
 Create a new directory anywhere, `cd` into it and execute the following commands ($NSF_main is the directory where NeatSeq-Flow is installed):
