@@ -19,7 +19,7 @@
 `git clone https://github.com/bioinfo-core-BGU/neatseq-flow-modules.git`
 
 
-## Get started
+## Getting started
 
 Create a new directory anywhere, `cd` into it and execute the following commands ($NSF_main is the directory where NeatSeq-Flow is installed):
 
@@ -30,7 +30,7 @@ Create a new directory anywhere, `cd` into it and execute the following commands
 
 ## Documentation
 
-[ReadTheDocs](http://neatseq-flow.readthedocs.io/en/latest/)
+Full documentation of **NeatSeq-Flow** is available on [ReadTheDocs](http://neatseq-flow.readthedocs.io/en/latest/).
 
 ## What is NeatSeq-Flow and why use it?
 
