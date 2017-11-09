@@ -16,6 +16,7 @@
 
 3. Clone the package of modules from github:
 
+`git clone https://github.com/bioinfo-core-BGU/neatseq-flow-modules.git`
 
 
 ## Get started
