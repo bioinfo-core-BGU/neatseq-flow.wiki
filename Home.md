@@ -1,4 +1,4 @@
-<img src="https://github.com/bioinfo-core-BGU/neatseq-flow/blob/master/doc/source/figs/NeatSeq_Flow_logo.png" width="200">
+<img src="https://github.com/bioinfo-core-BGU/neatseq-flow/blob/master/doc/source/figs/NeatSeq_Flow_logo.png" width="400">
 
 # **NeatSeq-Flow**: A Lightweight Software for Efficient Execution of High Throughput Sequencing Workflows.
 
